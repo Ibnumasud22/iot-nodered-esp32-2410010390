@@ -1,0 +1,58 @@
+[
+    {
+        "id": "48cfb47929b26512",
+        "type": "ui_gauge",
+        "z": "7e216d89b1234217",
+        "name": "Gauge Suhu",
+        "group": "3d0820a45ff70935",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Suhu Ruangan",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "30",
+        "seg2": "40",
+        "diff": false,
+        "className": "",
+        "x": 450,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "3d0820a45ff70935",
+        "type": "ui_group",
+        "name": "Monitoring Sensor",
+        "tab": "c62d228f112fe01d",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c62d228f112fe01d",
+        "type": "ui_tab",
+        "name": "Dashboard IoT",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "b5b258ceb5751934",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
